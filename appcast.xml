@@ -6,6 +6,16 @@
     <description>Beta updates for HydraLite Pro</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.35</title>
+      <sparkle:version>0.1.35</sparkle:version>
+      <sparkle:shortVersionString>0.1.35</sparkle:shortVersionString>
+      <pubDate>Sun, 13 Dec 2026 01:26:31 GMT</pubDate>
+      <enclosure url="https://github.com/sncerda/hydralite-releases/releases/download/v0.1.35/HydraLitePro-Setup-0.1.35.exe"
+                 sparkle:version="0.1.35"
+                 sparkle:shortVersionString="0.1.35"
+                 sparkle:edSignature="zv2HE6WbZhnIE6MhP5BHhfeELzzwiQLY91dtkphKD3t1F/E+Omqca3ef+G+08yQIClScaiYe8VEDW9ehvuPJDw==" length="24509000" sha256="d4a96877a4b79a184120d78d28ef9c34871211f218f4d4907182030eabf5bb5b" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 0.1.34</title>
       <sparkle:version>0.1.34</sparkle:version>
       <sparkle:shortVersionString>0.1.34</sparkle:shortVersionString>

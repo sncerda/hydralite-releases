@@ -4,5 +4,11 @@
     "sha256": "f83135cb5fe35d6d654ce50a1b4de6723609a472866b53e3f691a738725d3017",
     "length": 24444536,
     "edSignature": "GRPi1H4LFZXu8A707epaT1Aq22kZiU1czYujpPXWM+wUgNp8Gnj8XzqIqXVv4p90Ng0HvW+ZD31t3xtb+p6fBA=="
+  },
+  "0.1.35": {
+    "version": "0.1.35",
+    "sha256": "d4a96877a4b79a184120d78d28ef9c34871211f218f4d4907182030eabf5bb5b",
+    "length": 24509000,
+    "edSignature": "zv2HE6WbZhnIE6MhP5BHhfeELzzwiQLY91dtkphKD3t1F/E+Omqca3ef+G+08yQIClScaiYe8VEDW9ehvuPJDw=="
   }
 }
