@@ -22,5 +22,11 @@
     "sha256": "f3390feb760e3ae49d3c32f8e3acd0693306e1dac206cbbb69e9cbd4c9453c02",
     "length": 24528680,
     "edSignature": "R7so6ZhrKWl1d0tHZ0YFSyPmMqA5uFSdd0FCCXj1reaXu/6Mb9o6uAKPg5QDoZboSUVOOmajCZ50p01jXD5/Cg=="
+  },
+  "0.1.39": {
+    "version": "0.1.39",
+    "sha256": "6721a6c78e4a59c7a584646d02c8fe50614a2f59da6207b6c77c52c18d559784",
+    "length": 24615288,
+    "edSignature": "cnDVB4z8Gr6rnGOjtPsRNgdVR/7PkimdjP8QmhzM9Pzu/9PsVjTk0gARZ6vb+mECY8lreLtwQ9YIDMVc6DhwAQ=="
   }
 }
